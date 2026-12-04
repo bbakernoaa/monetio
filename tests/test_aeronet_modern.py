@@ -228,3 +228,29 @@ def test_aeronet_deferred_wide_output_stays_lazy_and_matches_eager():
         if variable.ndim > 0
     )
     xr.testing.assert_equal(eager, deferred.compute())
+
+
+def test_legacy_header_site_recovers_siteid(tmp_path):
+    """Legacy files name the site only in the preamble (``Site=...``).
+
+    The (time, node) expansion needs siteid; without a per-row site column it
+    must be recovered from the header, and the lazy schema probe (which
+    re-parses through read_aeronet_csv) must agree with the eager frame.
+    """
+    from monetio.readers.aeronet import read_aeronet_csv
+
+    content = (
+        "AERONET Level 1.5 Data\n"
+        "Site=TEST\n"
+        "Latitude=40.0, Longitude=-105.0, Elevation=1500.0\n"
+        "Version 3\n"
+        "\n"
+        "Date(dd:mm:yyyy),Time(hh:mm:ss),Site_Latitude(Degrees),Site_Longitude(Degrees),Site_Elevation(m),AOD_550nm\n"
+        "01:01:2023,00:00:00,40.0,-105.0,1500.0,0.1\n"
+        "01:01:2023,01:00:00,40.0,-105.0,1500.0,0.2\n"
+    )
+    path = tmp_path / "legacy.csv"
+    path.write_text(content)
+    df = read_aeronet_csv(str(path))
+    assert "siteid" in df.columns
+    assert (df["siteid"] == "TEST").all()

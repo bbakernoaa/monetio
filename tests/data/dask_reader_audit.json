@@ -566,7 +566,7 @@
       "code_hashes": [
         {
           "path": "monetio/readers/aeronet.py",
-          "sha256": "7208bf377e85e6d8ed6d240ac5028cc274993b062a628db3b6ca009a51aa309c"
+          "sha256": "c3a0a1f9ba074f4cbe4503c4d52c6684b300e904b71f4d5eba83d86f56fe2dea"
         },
         {
           "path": "monetio/readers/airnow.py",
@@ -593,7 +593,7 @@
           "sha256": "0ef3cf3c09f6fb416484c2f7649c8503b2b18d7954f91a448bedb7a27fbbf6a1"
         }
       ],
-      "code_revision": "b159c52ff1ae1cd2d15238ac74471e562315940d+relevant-files-sha256:8e48d717fd6037b65061b66e38ea4ea71099f177db8b4b82b250323c20a4c60b",
+      "code_revision": "b159c52ff1ae1cd2d15238ac74471e562315940d+relevant-files-sha256:0004c2249b0c83b9b7546359dff30c98b1879f13ca42c227423b05a00283d23c",
       "command": ".venv/bin/python -m pytest tests/test_conformance.py::test_c05_dual_backend_equivalence -q",
       "dependency_fingerprint": "b00a4483aa7a2bdf04ef4a20338c4d0118c6d06029d826de003cd8c7fcf8eddf",
       "dependency_versions": {
@@ -1260,7 +1260,7 @@
       "code_hashes": [
         {
           "path": "monetio/readers/aeronet.py",
-          "sha256": "7208bf377e85e6d8ed6d240ac5028cc274993b062a628db3b6ca009a51aa309c"
+          "sha256": "c3a0a1f9ba074f4cbe4503c4d52c6684b300e904b71f4d5eba83d86f56fe2dea"
         },
         {
           "path": "monetio/readers/base.py",
@@ -1275,7 +1275,7 @@
           "sha256": "cad8033d5558de0a70f6073a454cfefcc6e7c9bb54ad836a53e08677b32faf01"
         }
       ],
-      "code_revision": "b159c52ff1ae1cd2d15238ac74471e562315940d+relevant-files-sha256:1139fee000ceb6b5bfd4acd017f7ebfb17f9bac200a641bd82db0831593107ab",
+      "code_revision": "b159c52ff1ae1cd2d15238ac74471e562315940d+relevant-files-sha256:ba5887271db8f9c2e1de9f2c00b1dee4ca1db25bc10e7da2571fcee01349fe39",
       "command": ".venv/bin/python -m pytest tests/test_dask_reader_execution.py::test_aeronet_use_dask_alias_returns_lazy_table -q",
       "dependency_fingerprint": "85841d361f2dbac6665a4f2fa93a4b2f812b6550588405c4197f8535962c6216",
       "dependency_versions": {
@@ -3339,7 +3339,7 @@
       "code_hashes": [
         {
           "path": "monetio/readers/aeronet.py",
-          "sha256": "7208bf377e85e6d8ed6d240ac5028cc274993b062a628db3b6ca009a51aa309c"
+          "sha256": "c3a0a1f9ba074f4cbe4503c4d52c6684b300e904b71f4d5eba83d86f56fe2dea"
         },
         {
           "path": "monetio/readers/airnow.py",
@@ -3355,14 +3355,14 @@
         },
         {
           "path": "tests/test_aeronet_modern.py",
-          "sha256": "764adff936319d26f5d8ac2e96f62c00df85c968d1c8f1ee3e0e2dd16eb9b19a"
+          "sha256": "151d5ec9867908fc9be60327d9071ab97fa42634915b906bccdfc7b6939254a6"
         },
         {
           "path": "tests/test_airnow_modern.py",
           "sha256": "0c095e164de6fe63e0cbe738a627d16d3102bfcdb2c725c13a099ae2ac672318"
         }
       ],
-      "code_revision": "b159c52ff1ae1cd2d15238ac74471e562315940d+relevant-files-sha256:cc55e4d1aeaae33cf0199c229f1ca72cae92d1018f137d4e6d7daeb3a19b7d33",
+      "code_revision": "b159c52ff1ae1cd2d15238ac74471e562315940d+relevant-files-sha256:c53d8ace5ac455eb1df3af65b1d7a0a0532a283a48e618ee211d6ff973822455",
       "command": ".venv/bin/python -m pytest tests/test_airnow_modern.py::test_airnow_deferred_table_preserves_long_rows tests/test_aeronet_modern.py::test_aeronet_deferred_table_preserves_rows_and_dtypes -q",
       "dependency_fingerprint": "b00a4483aa7a2bdf04ef4a20338c4d0118c6d06029d826de003cd8c7fcf8eddf",
       "dependency_versions": {
@@ -3467,7 +3467,7 @@
       "code_hashes": [
         {
           "path": "monetio/readers/aeronet.py",
-          "sha256": "7208bf377e85e6d8ed6d240ac5028cc274993b062a628db3b6ca009a51aa309c"
+          "sha256": "c3a0a1f9ba074f4cbe4503c4d52c6684b300e904b71f4d5eba83d86f56fe2dea"
         },
         {
           "path": "monetio/readers/base.py",
@@ -3479,10 +3479,10 @@
         },
         {
           "path": "tests/test_aeronet_modern.py",
-          "sha256": "764adff936319d26f5d8ac2e96f62c00df85c968d1c8f1ee3e0e2dd16eb9b19a"
+          "sha256": "151d5ec9867908fc9be60327d9071ab97fa42634915b906bccdfc7b6939254a6"
         }
       ],
-      "code_revision": "b159c52ff1ae1cd2d15238ac74471e562315940d+relevant-files-sha256:c41e916553c033113fc20aed2eba4a467f689cc068079f0888a3bd29dbbd0be2",
+      "code_revision": "b159c52ff1ae1cd2d15238ac74471e562315940d+relevant-files-sha256:32c8d7083e2f8b57908123e3d4790b90d3d25ffc6c1265b969225099f2ae1acd",
       "command": ".venv/bin/python -m pytest tests/test_aeronet_modern.py::test_aeronet_wide_output_keeps_data_variables_dask_backed -q",
       "dependency_fingerprint": "b00a4483aa7a2bdf04ef4a20338c4d0118c6d06029d826de003cd8c7fcf8eddf",
       "dependency_versions": {
@@ -3504,7 +3504,7 @@
         {
           "factory": "tests/test_aeronet_modern.py::test_aeronet_wide_output_keeps_data_variables_dask_backed",
           "factory_source_path": "tests/test_aeronet_modern.py",
-          "factory_source_sha256": "764adff936319d26f5d8ac2e96f62c00df85c968d1c8f1ee3e0e2dd16eb9b19a",
+          "factory_source_sha256": "151d5ec9867908fc9be60327d9071ab97fa42634915b906bccdfc7b6939254a6",
           "fixture_id": "generated:aeronet-wide-test",
           "kind": "generated",
           "parameters": {
@@ -3530,7 +3530,7 @@
       "code_hashes": [
         {
           "path": "monetio/readers/aeronet.py",
-          "sha256": "7208bf377e85e6d8ed6d240ac5028cc274993b062a628db3b6ca009a51aa309c"
+          "sha256": "c3a0a1f9ba074f4cbe4503c4d52c6684b300e904b71f4d5eba83d86f56fe2dea"
         },
         {
           "path": "monetio/readers/base.py",
@@ -3542,10 +3542,10 @@
         },
         {
           "path": "tests/test_aeronet_modern.py",
-          "sha256": "764adff936319d26f5d8ac2e96f62c00df85c968d1c8f1ee3e0e2dd16eb9b19a"
+          "sha256": "151d5ec9867908fc9be60327d9071ab97fa42634915b906bccdfc7b6939254a6"
         }
       ],
-      "code_revision": "b159c52ff1ae1cd2d15238ac74471e562315940d+relevant-files-sha256:c41e916553c033113fc20aed2eba4a467f689cc068079f0888a3bd29dbbd0be2",
+      "code_revision": "b159c52ff1ae1cd2d15238ac74471e562315940d+relevant-files-sha256:32c8d7083e2f8b57908123e3d4790b90d3d25ffc6c1265b969225099f2ae1acd",
       "command": ".venv/bin/python -m pytest tests/test_aeronet_modern.py::test_aeronet_deferred_wide_output_stays_lazy_and_matches_eager -q",
       "dependency_fingerprint": "b00a4483aa7a2bdf04ef4a20338c4d0118c6d06029d826de003cd8c7fcf8eddf",
       "dependency_versions": {
@@ -3567,7 +3567,7 @@
         {
           "factory": "tests/test_aeronet_modern.py::test_aeronet_deferred_wide_output_stays_lazy_and_matches_eager",
           "factory_source_path": "tests/test_aeronet_modern.py",
-          "factory_source_sha256": "764adff936319d26f5d8ac2e96f62c00df85c968d1c8f1ee3e0e2dd16eb9b19a",
+          "factory_source_sha256": "151d5ec9867908fc9be60327d9071ab97fa42634915b906bccdfc7b6939254a6",
           "fixture_id": "generated:aeronet-deferred-wide-test",
           "kind": "generated",
           "parameters": {
@@ -8370,7 +8370,7 @@
       "code_hashes": [
         {
           "path": "monetio/readers/aeronet.py",
-          "sha256": "7208bf377e85e6d8ed6d240ac5028cc274993b062a628db3b6ca009a51aa309c"
+          "sha256": "c3a0a1f9ba074f4cbe4503c4d52c6684b300e904b71f4d5eba83d86f56fe2dea"
         },
         {
           "path": "monetio/readers/base.py",
@@ -8385,7 +8385,7 @@
           "sha256": "ae587ec3edc4f13009af93b0554ea383461ddb775f12fad039e23e2db1b13899"
         }
       ],
-      "code_revision": "b159c52ff1ae1cd2d15238ac74471e562315940d+relevant-files-sha256:b3f61d95c7bbd3483134a73981541377cb0c35540265a359892a641109609094",
+      "code_revision": "b159c52ff1ae1cd2d15238ac74471e562315940d+relevant-files-sha256:07bd723562108b93442e1df6e8282729a4ae21ccac20a43de8ae2d34db5cc5b2",
       "command": ".venv/bin/python -m pytest tests/test_scale_distributed.py -k 'point_deferred_equivalent_on_process_workers or point_wide_deferred_equivalent_on_process_workers or aqs_use_dask_output_runs_on_process_workers or tolnet_deferred_output_runs_on_process_workers or aeronet_deferred_output_runs_on_process_workers' -q -s --tb=short",
       "dependency_fingerprint": "b00a4483aa7a2bdf04ef4a20338c4d0118c6d06029d826de003cd8c7fcf8eddf",
       "dependency_versions": {
@@ -8618,7 +8618,7 @@
       "code_hashes": [
         {
           "path": "monetio/readers/aeronet.py",
-          "sha256": "7208bf377e85e6d8ed6d240ac5028cc274993b062a628db3b6ca009a51aa309c"
+          "sha256": "c3a0a1f9ba074f4cbe4503c4d52c6684b300e904b71f4d5eba83d86f56fe2dea"
         },
         {
           "path": "monetio/readers/airnow.py",
@@ -8637,7 +8637,7 @@
           "sha256": "cad8033d5558de0a70f6073a454cfefcc6e7c9bb54ad836a53e08677b32faf01"
         }
       ],
-      "code_revision": "b159c52ff1ae1cd2d15238ac74471e562315940d+relevant-files-sha256:36be14b14100f4aad5581f5c1e5c78ba47355525c30ca42b9353b20b29c73f07",
+      "code_revision": "b159c52ff1ae1cd2d15238ac74471e562315940d+relevant-files-sha256:6521ae317a4dc451e17866af48403a50d440cbc0d347374b0e72159551cb2889",
       "command": ".venv/bin/python -m pytest tests/test_dask_reader_execution.py -k text_point_readers_reject_array_chunks_before_io -q --tb=short",
       "dependency_fingerprint": "15389e4556e683326f0c23ec0247e7c32b0830a0f3a8ec1ba45392e5518682d4",
       "dependency_versions": {
@@ -11444,7 +11444,7 @@
       "code_hashes": [
         {
           "path": "monetio/readers/aeronet.py",
-          "sha256": "7208bf377e85e6d8ed6d240ac5028cc274993b062a628db3b6ca009a51aa309c"
+          "sha256": "c3a0a1f9ba074f4cbe4503c4d52c6684b300e904b71f4d5eba83d86f56fe2dea"
         },
         {
           "path": "monetio/readers/base.py",
@@ -11459,7 +11459,7 @@
           "sha256": "9f36fccc44bf7b6cfcd8cf73aa0ee95ba5be8d27fa25f8ab77ee9d3ab376cba1"
         }
       ],
-      "code_revision": "b159c52ff1ae1cd2d15238ac74471e562315940d+relevant-files-sha256:3dcaa3b1879e032e1561732e0e5d282310d217fabef8317bb0e50df2cb74d66c",
+      "code_revision": "b159c52ff1ae1cd2d15238ac74471e562315940d+relevant-files-sha256:891c562a499d5e5a3c572f4eee36917fa38542db82e2d60f812ca76698e3a37e",
       "command": ".venv/bin/pytest -q tests/test_aeronet.py::test_aeronet_query_selection_reaches_request_and_dask_outputs --tb=short",
       "dependency_fingerprint": "f7d27dcc456f5be978e5e494f259d0ea4b5fa979c199db14daeb524ef36dea06",
       "dependency_versions": {
@@ -21203,7 +21203,7 @@
         {
           "factory": "tests/test_aeronet_modern.py::test_aeronet_wide_output_keeps_data_variables_dask_backed",
           "factory_source_path": "tests/test_aeronet_modern.py",
-          "factory_source_sha256": "764adff936319d26f5d8ac2e96f62c00df85c968d1c8f1ee3e0e2dd16eb9b19a",
+          "factory_source_sha256": "151d5ec9867908fc9be60327d9071ab97fa42634915b906bccdfc7b6939254a6",
           "fixture_id": "generated:aeronet-wide-test",
           "kind": "generated",
           "parameters": {
@@ -21341,7 +21341,7 @@
         {
           "factory": "tests/test_aeronet_modern.py::test_aeronet_deferred_wide_output_stays_lazy_and_matches_eager",
           "factory_source_path": "tests/test_aeronet_modern.py",
-          "factory_source_sha256": "764adff936319d26f5d8ac2e96f62c00df85c968d1c8f1ee3e0e2dd16eb9b19a",
+          "factory_source_sha256": "151d5ec9867908fc9be60327d9071ab97fa42634915b906bccdfc7b6939254a6",
           "fixture_id": "generated:aeronet-deferred-wide-test",
           "kind": "generated",
           "parameters": {

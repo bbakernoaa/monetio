@@ -842,6 +842,22 @@ def read_aeronet_csv(
         }
     )
 
+    # Legacy AERONET files name the site only in the metadata preamble
+    # (``Site=...``) and carry no per-row site column. The (time, node)
+    # expansion needs siteid, so recover it from the header when absent.
+    # The lazy schema probe re-parses through this same function, so eager
+    # and deferred frames keep identical columns.
+    if "siteid" not in df.columns:
+        for line in header_lines[:skiprows]:
+            key, sep, value = line.partition("=")
+            if (
+                sep
+                and key.strip().lower() in {"site", "site_name", "aeronet_site"}
+                and value.strip()
+            ):
+                df["siteid"] = value.strip()
+                break
+
     # Apply scientific hygiene
     if "latitude" in df.columns and "longitude" in df.columns:
         df = df.dropna(subset=["latitude", "longitude"])
